@@ -1,16 +1,16 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://github-readme-stats.vercel.app/api?username=HiccupRL&show_icons=true&icon_color=CE1D2D&text_color=c9d1d9&bg_color=0d1117&border_color=30363d&hide_title=true"
+    srcset="https://raw.githubusercontent.com/HiccupRL/HiccupRL/output/github-stats-dark.svg"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://github-readme-stats.vercel.app/api?username=HiccupRL&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true"
+    srcset="https://raw.githubusercontent.com/HiccupRL/HiccupRL/output/github-stats.svg"
   />
   <img
     align="right"
     alt="HiccupRL's GitHub Stats"
-    src="https://github-readme-stats.vercel.app/api?username=HiccupRL&show_icons=true&icon_color=CE1D2D&text_color=718096&bg_color=ffffff&hide_title=true"
+    src="https://raw.githubusercontent.com/HiccupRL/HiccupRL/output/github-stats.svg"
   />
 </picture>
 

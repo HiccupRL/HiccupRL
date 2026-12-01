@@ -1,4 +1,4 @@
-name: Generate contribution snake
+name: Generate profile SVGs
 
 on:
   schedule:
@@ -16,6 +16,9 @@ jobs:
       contents: write
 
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate snake SVGs
         uses: Platane/snk/svg-only@v3
         with:
@@ -23,6 +26,13 @@ jobs:
           outputs: |
             dist/github-contribution-grid-snake.svg?color_snake=purple
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=purple
+
+      - name: Generate GitHub stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+          OUTPUT_DIR: dist
+        run: python3 .github/scripts/generate_stats.py
 
       - name: Publish SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
